@@ -1,4 +1,4 @@
-
+// swift: recreating appStore - Horizontal Scroll direction UICollectionView(EP1)
 import UIKit
 
 @UIApplicationMain
