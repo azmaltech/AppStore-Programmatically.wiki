@@ -2,17 +2,19 @@
     import UIKit
     class FeaturedAppsController: UICollectionViewController, UICollectionViewDelegateFlowLayout {
       
-      private var cellId = "cellId"
+      private var cellIdOne = "cellIdAzmalTech" // sir id is "cellId"
+
       override func viewDidLoad() {
         super.viewDidLoad()
    
         collectionView?.backgroundColor = UIColor.green // sir color is white
         
-        collectionView?.register(CategoryCell.self, forCellWithReuseIdentifier: cellId)
+        collectionView?.register(CategoryCell.self, forCellWithReuseIdentifier: cellIdOne)
       }
       
       override func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
-        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: cellId, for: indexPath) as! CategoryCell
+
+        let cell = collectionView.dequeueReusableCell(withReuseIdentifier: cellIdOne, for: indexPath) as! CategoryCell
         return cell
       }
       
@@ -22,6 +24,7 @@
       
       // this func is of UICollectionViewDelegateFlowlayout. it is about size
       func collectionView(_ collectionView: UICollectionView, layout collectionViewLayout: UICollectionViewLayout, sizeForItemAt indexPath: IndexPath) -> CGSize {
+
         return CGSize(width: view.frame.width, height: 150)
       }
       
