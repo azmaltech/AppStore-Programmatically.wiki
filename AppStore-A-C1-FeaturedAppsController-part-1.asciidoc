@@ -2,7 +2,7 @@
     import UIKit
     class FeaturedAppsController: UICollectionViewController, UICollectionViewDelegateFlowLayout {
       
-      private var cellId = "cellId"
+      private var cellId = "cellIdOne" // sir id is "cellId
       override func viewDidLoad() {
         super.viewDidLoad()
    
