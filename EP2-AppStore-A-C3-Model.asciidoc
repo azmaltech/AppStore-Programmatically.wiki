@@ -1,0 +1,56 @@
+
+import UIKit
+// sir file saved Models.swift
+class AppCategory: NSObject {
+  
+  var name: String?
+  var apps: [App]?
+  
+  static func sampleAppCategories() -> [AppCategory] {
+    
+    let bestNewAppsCategory = AppCategory()
+    bestNewAppsCategory.name = "Best New Apps AA"
+    
+    var apps = [App]()
+    
+    // Apps Category Headline
+    let frozenApp = App()
+    frozenApp.name = "Disney Build it: Frozen a"
+    frozenApp.imageName = "imageNameA"
+    frozenApp.category = "Entertainment a"
+    frozenApp.price = NSNumber(floatLiteral: 3.11)
+    apps.append(frozenApp)
+    
+    bestNewAppsCategory.apps = apps
+    
+    // Apps Category Headline
+    let bestNewGameCategory = AppCategory()
+    bestNewGameCategory.name = "Best New Games BB"
+    
+    var bestNewGamesApps = [App]()
+    
+    let telepaintApp = App()
+    telepaintApp.name = "TelePaint a"
+    telepaintApp.category = "Games a"
+    telepaintApp.imageName = "imageNameB"
+    telepaintApp.price = NSNumber(floatLiteral: 2.22)
+    
+    bestNewGamesApps.append(telepaintApp)
+    
+    bestNewGameCategory.apps = bestNewGamesApps
+    
+    return [bestNewAppsCategory, bestNewGameCategory]
+    
+  }
+}
+
+
+class App: NSObject {
+  
+  var id: NSNumber?
+  var name: String?
+  var category: String?
+  var imageName: String?
+  var price: NSNumber?
+  
+}
